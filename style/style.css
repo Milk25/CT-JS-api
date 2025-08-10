@@ -1,0 +1,28 @@
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    justify-content: space-evenly;
+    background-color: rgb(24, 95, 97);
+    height: 1800px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: brown;
+    color:aliceblue;
+    border-radius: 15px;
+}
+
+h1 {
+    color: rgb(244, 7, 7);
+}
+
+footer {
+    margin-top: 29px;
+    color: aliceblue;
+}
+

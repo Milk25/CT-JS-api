@@ -1,0 +1,1 @@
+This API assignment was wothwhile but it seem tricky. I have a question for the staff member(if you have any problems with fetching data or APIs call). Can you let me know how to get better at it, please. I've been using semantic elements all along getting use to them they work great in deed!! The last fetch isn't working at all.(fetching public APIs).
